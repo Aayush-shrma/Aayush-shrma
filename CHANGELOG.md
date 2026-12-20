@@ -4,6 +4,22 @@ All notable changes to this profile repository are documented here.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [3.0.0] — 2026-12-20
+
+### Added
+
+- **Seek showcase.** An animated demo of the Seek search bar (`assets/seek-demo-{dark,light}.svg`)
+  cycling through app search, `/img`, `/pdf` and `>` commands, with download and source links.
+- **Drawzy** and an **Open source** section listing merged upstream pull requests.
+- **Animated footer** (`assets/footer-wave-{dark,light}.svg`): three drifting waves.
+
+### Changed
+
+- **Header redrawn.** The name now flows through a moving gradient, and a terminal types
+  `whoami`, a Seek search, `pytest -q` and `git push` on a loop. Chips fade in one by one;
+  glows drift and a scan line sweeps the grid. All motion stops under `prefers-reduced-motion`.
+- Typing line, skill icons (Rust, Tauri, TypeScript, Node.js, Electron) and the build loop updated.
+
 ## [2.0.0] — 2026-10-18
 
 ### Added
