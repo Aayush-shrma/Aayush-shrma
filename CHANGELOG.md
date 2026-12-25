@@ -4,6 +4,17 @@ All notable changes to this profile repository are documented here.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [4.0.0] - 2026-12-25
+
+### Changed
+
+- Rewrote the README as plain text: who I am, what I built, what I got merged.
+- Corrected the open source list and dropped numbers the project repos don't back up.
+
+### Removed
+
+- Badges, typing line, stats card, contribution snake (and its nightly workflow), header and footer art.
+
 ## [3.0.0] — 2026-12-20
 
 ### Added
