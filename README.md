@@ -47,7 +47,7 @@ I'm a CS undergrad from India who learns by shipping. Most of what I build is ba
 
 <table>
   <tr>
-    <td width="33%" valign="top"><b>⚡ Instant</b><br><sub>1.2M files indexed in about 10 seconds; results while you type. Learns what you pick, so <code>power</code> means PowerShell for you.</sub></td>
+    <td width="33%" valign="top"><b>⚡ Instant</b><br><sub>1.2M files indexed in about 10 seconds, then searched in under 15 ms as you type. Learns what you pick, so <code>power</code> means PowerShell for you.</sub></td>
     <td width="33%" valign="top"><b>🖼️ Reads your screenshots</b><br><sub>On-device OCR with four passes, so white-on-dark meme text gets found too. Search by a whole sentence.</sub></td>
     <td width="33%" valign="top"><b>🎨 Yours</b><br><sub>Settings window with 11 themes, any accent, shape and size, your own hotkey, the folders it watches, and self-updates.</sub></td>
   </tr>
@@ -114,7 +114,7 @@ I'm a CS undergrad from India who learns by shipping. Most of what I build is ba
 
 Merged upstream:
 
-- **[Prathambist/Islet](https://github.com/Prathambist/Islet)**: clipboard history with automatic expiry; auto-install updates, a Glass theme and device batteries
+- **[Prathambist/Islet](https://github.com/Prathambist/Islet)**: clipboard history with automatic expiry; auto-install updates, a Glass theme and device batteries; a shelf where new screenshots no longer push out saved files
 - **[Luligu/matterbridge](https://github.com/Luligu/matterbridge)**: fixed the thermostat running state for presets
 - **[scs0209/laya-guard](https://github.com/scs0209/laya-guard)**: named the verdict log field to match the API
 
